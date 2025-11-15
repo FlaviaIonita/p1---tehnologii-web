@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Ionita Ioana Flavia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contactează-mă</h1>
+        <nav>
+            <ul>
+                <li><a href="acasa.html">Acasă</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formular de contact</h2>
+            <p>Dacă dorești să îmi lași un mesaj, completează formularul de mai jos:</p>
+            <form action="mailto:ionita.ioana@example.com" method="post" enctype="text/plain">
+                <label for="nume">Nume:</label>
+                <input type="text" id="nume" name="name" placeholder="Introdu numele tău" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="exemplu@email.com" required>
+
+                <label for="subiect">Subiect:</label>
+                <input type="text" id="subiect" name="subject" placeholder="Despre ce este vorba?" required>
+
+                <label for="mesaj">Mesaj:</label>
+                <textarea id="mesaj" name="body" rows="5" placeholder="Scrie mesajul tău aici..." required></textarea>
+
+                <button type="submit">Trimite mesaj</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Alternativ</h2>
+            <p>Poți trimite direct un email apăsând mai jos:</p>
+            <p>
+                <a href="mailto:ionita.ioana@example.com?subject=Salut!&body=Buna%20Ioana,%20as%20dori%20sa%20iau%20legatura%20cu%20tine.">
+  Trimite un email
+</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ionita Ioana Flavia | Toate drepturile rezervate</p>
+    </footer>
+</body>
+</html>
